@@ -5,3 +5,8 @@
 
 # Local-only for now
 CLAUDE.md
+
+# Claude Design source + runtime, pulled from the design project.
+# Only the bundled public/APB-Network-Explorer.html is committed.
+public/APB-Network-Explorer.dc.html
+public/support.js
